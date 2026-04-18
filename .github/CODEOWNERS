@@ -1,0 +1,29 @@
+# Replace the GitHub handles below with real users or teams before enabling required reviews.
+
+# Example:
+
+# \* @your-org/platform-team
+
+# /backend/ @your-org/backend-team
+
+# /admin/ @your-org/frontend-team
+
+# /mobile/ @your-org/mobile-team
+
+# /docs/ @your-org/product-team
+
+# /.github/ @your-org/devops-team
+
+# Monorepo ownership template
+
+# \* @your-org/engineering
+
+# /backend/ @your-org/backend-team
+
+# /admin/ @your-org/admin-team
+
+# /mobile/ @your-org/mobile-team
+
+# /docs/ @your-org/product-team
+
+# /.github/ @your-org/devops-team

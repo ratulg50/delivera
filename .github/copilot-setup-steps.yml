@@ -1,0 +1,13 @@
+version: 1
+setup:
+  - name: Backend dependencies
+    run: cd backend && composer install && npm install
+  - name: Admin dependencies
+    run: cd admin && npm install
+  - name: Mobile dependencies
+    run: cd mobile && flutter pub get
+  - name: Local infrastructure
+    run: docker compose up -d
+notes:
+  - MinIO is local-only development storage.
+  - Production object storage and backup uploads use Backblaze B2.
