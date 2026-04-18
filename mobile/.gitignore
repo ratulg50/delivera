@@ -1,0 +1,12 @@
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.metadata
+build/
+
+# Platform-generated dependencies
+ios/Pods/
+ios/.symlinks/
+macos/Pods/

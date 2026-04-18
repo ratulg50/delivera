@@ -12,17 +12,6 @@ Thumbs.db
 # Logs
 *.log
 
-# Flutter / Dart
-mobile/.dart_tool/
-mobile/.flutter-plugins
-mobile/.flutter-plugins-dependencies
-mobile/.packages
-mobile/build/
-mobile/.metadata
-mobile/ios/Pods/
-mobile/ios/.symlinks/
-mobile/macos/Pods/
-
 # General temp files
 *.tmp
 *.temp
