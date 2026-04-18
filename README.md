@@ -6,7 +6,7 @@ Monorepo for the confirmed delivery-system architecture:
 - `admin/` React admin dashboard with analytics charts, order monitoring, user management, and location preview.
 - `mobile/` Flutter app scaffold for sales and delivery flows with offline-first retry support.
 - `docs/` shared deployment and operating documentation.
-- `.github/` monorepo governance, path-based CI workflows, and AI orchestration instructions.
+- `.github/` monorepo governance and AI orchestration instructions.
 - `docker-compose.yml` local infrastructure for PostgreSQL and MinIO.
 
 ## Monorepo operating model
@@ -17,8 +17,6 @@ Delivera stays in one repository, with separate pipelines, environment files, an
 - `admin/` deploys as static assets.
 - `mobile/` builds independently for app distribution.
 - `docs/` and `.github/` stay shared at repo level.
-
-Each app has its own GitHub Actions workflow under `.github/workflows/`.
 
 ## Local infrastructure
 
@@ -78,8 +76,6 @@ php artisan serve
 
 JWT uses `JWT_SECRET` when set, otherwise falls back to `APP_KEY`.
 
-Backend CI is path-scoped in `.github/workflows/backend-ci.yml`.
-
 ## Admin
 
 ```bash
@@ -89,8 +85,6 @@ npm run dev
 ```
 
 Set `VITE_API_BASE_URL=http://localhost:8000/api/v1` for the live API.
-
-Admin CI is path-scoped in `.github/workflows/admin-ci.yml`.
 
 ## Mobile
 
@@ -103,5 +97,3 @@ flutter run --dart-define=API_BASE_URL=http://10.0.2.2:8000/api/v1
 ```
 
 The Android emulator should hit the host machine via `10.0.2.2`.
-
-Mobile CI is path-scoped in `.github/workflows/mobile-ci.yml`.

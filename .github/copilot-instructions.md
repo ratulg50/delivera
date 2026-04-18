@@ -6,7 +6,7 @@
 - `admin/` contains the React admin panel.
 - `mobile/` contains the Flutter mobile client.
 - `docs/` contains deployment and operating documentation.
-- `.github/` contains repo governance, CI workflows, prompts, and agent instructions.
+- `.github/` contains repo governance, prompts, and agent instructions.
 
 ## Working rules
 
@@ -22,14 +22,7 @@
 - Backend: `composer test`, `php artisan route:list`, and `npm run build` inside `backend/` when assets or Vite config change.
 - Admin: `npm run lint` and `npm run build` inside `admin/`.
 - Mobile: `flutter analyze` and `flutter test` inside `mobile/`.
-- Docs and `.github`: verify impacted workflows, instructions, and deployment steps are consistent with the implemented code.
-
-## CI intent
-
-- `backend-ci.yml` runs only for backend-related paths.
-- `admin-ci.yml` runs only for admin-related paths.
-- `mobile-ci.yml` runs only for mobile-related paths.
-- `security-scan.yml` is repo-wide.
+- Docs and `.github`: verify impacted instructions and deployment steps are consistent with the implemented code.
 
 ## Environment boundaries
 
